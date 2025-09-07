@@ -11,16 +11,16 @@ module "vpc" {
     }
     subnet_2 = {
       cidr_block = "10.0.1.0/24"
-	  # Public subnets are indicated by setting the "public" option to true.
-      public     = true
-      az         = "us-west-2b"
+      # Public subnets are indicated by setting the "public" option to true.
+      public = true
+      az     = "us-west-2b"
     }
-	subnet_3 = {
+    subnet_3 = {
       cidr_block = "10.0.2.0/24"
       public     = true
       az         = "us-west-2c"
     }
-	subnet_4 = {
+    subnet_4 = {
       cidr_block = "10.0.3.0/24"
       az         = "us-west-2a"
     }
